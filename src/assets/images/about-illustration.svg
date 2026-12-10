@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" fill="none" font-family="Inter, Arial, sans-serif">
+  <defs>
+    <pattern id="g" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" stroke="#2859C5" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect width="520" height="420" rx="8" fill="#EDF4FF"/>
+  <rect width="520" height="420" rx="8" fill="url(#g)"/>
+  <!-- traces -->
+  <g stroke="#2859C5" stroke-width="2" stroke-opacity=".5" stroke-linecap="round">
+    <path d="M110 90 H190 L225 140 V170"/>
+    <path d="M410 90 H330 L295 140 V170"/>
+    <path d="M110 330 H190 L225 280 V250"/>
+    <path d="M410 330 H330 L295 280 V250"/>
+  </g>
+  <!-- chip -->
+  <rect x="190" y="170" width="140" height="80" rx="8" fill="#fff" stroke="#2859C5" stroke-width="3"/>
+  <g stroke="#2859C5" stroke-width="3" stroke-linecap="round"><path d="M215 170v-10M245 170v-10M275 170v-10M305 170v-10M215 250v10M245 250v10M275 250v10M305 250v10"/></g>
+  <text x="260" y="218" text-anchor="middle" font-size="30" font-weight="700" fill="#15243D" font-family="Poppins, Arial, sans-serif">AI/ML</text>
+  <!-- participant nodes -->
+  <g>
+    <circle cx="90" cy="90" r="30" fill="#fff" stroke="#2859C5" stroke-width="3"/>
+    <circle cx="430" cy="90" r="30" fill="#fff" stroke="#0D9488" stroke-width="3"/>
+    <circle cx="90" cy="330" r="30" fill="#fff" stroke="#0D9488" stroke-width="3"/>
+    <circle cx="430" cy="330" r="30" fill="#fff" stroke="#2859C5" stroke-width="3"/>
+  </g>
+  <g font-size="13" font-weight="600" fill="#15243D" text-anchor="middle">
+    <text x="90" y="95">Research</text>
+    <text x="430" y="95">Industry</text>
+    <text x="90" y="335">Academia</text>
+    <text x="430" y="335">Students</text>
+  </g>
+  <g fill="#0D9488"><circle cx="225" cy="140" r="5"/><circle cx="295" cy="280" r="5"/></g>
+  <g fill="#2859C5"><circle cx="295" cy="140" r="5"/><circle cx="225" cy="280" r="5"/></g>
+</svg>
