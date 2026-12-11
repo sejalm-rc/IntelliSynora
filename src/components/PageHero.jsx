@@ -31,7 +31,7 @@ export default function PageHero({ title, text, children }) {
             <li aria-current="page" className="font-semibold text-ink">{title}</li>
           </ol>
         </motion.nav>
-        <motion.h1 variants={staggerItem} className="mt-5 max-w-3xl text-4xl font-bold leading-tight sm:text-5xl">
+        <motion.h1 variants={staggerItem} className="mt-5 max-w-3xl text-4xl font-semibold leading-tight sm:text-5xl">
           {title}
         </motion.h1>
         {text && (
