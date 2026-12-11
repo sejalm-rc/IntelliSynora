@@ -492,7 +492,7 @@ export default function Registration() {
           transition={{ duration: 0.6 }}
           className="relative max-w-5xl mx-auto"
         >
-          <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight">
+          <h2 className="font-serif text-2xl text-white sm:text-3xl lg:text-4xl font-[600] leading-tight">
             Register for{" "}
             <span className="text-[#FFD34F]">IntelliSynora 2027</span>
           </h2>
