@@ -128,51 +128,68 @@ export default function CallForPapers() {
   return (
     <main className="overflow-hidden bg-white text-[#080D45]">
 
-      {/* HERO SECTION */}
+     {/* ================= HERO SECTION ================= */}
 
-      <section
-        className="relative flex min-h-[240px] items-center overflow-hidden bg-[#F5F9FA] sm:min-h-[360px] lg:min-h-[380px]"
+<section
+  className="relative flex min-h-[240px] items-center overflow-hidden
+  bg-[#F5F9FA] sm:min-h-[360px] lg:min-h-[380px]"
+>
+  {/* Background Image */}
 
+  <div
+    className="absolute inset-0 bg-no-repeat"
+    style={{
+      backgroundImage: `url(${callForPaperBg})`,
+      backgroundSize: "100% 100%",
+      backgroundPosition: "center top",
+    }}
+  />
+
+  {/* Mobile Overlay */}
+
+  <div
+    className="absolute inset-0 bg-gradient-to-r
+    from-white/95 via-white/70 to-transparent sm:hidden"
+  />
+
+  {/* Hero Content */}
+
+  <div
+    className="relative z-10 mx-auto w-full
+    max-w-[1280px] px-5 sm:px-8 lg:px-12"
+  >
+    <motion.div
+      initial={{ opacity: 0, x: -35 }}
+      animate={{ opacity: 1, x: 0 }}
+      transition={{ duration: 0.7 }}
+    >
+      <p
+        className="mb-2 text-[13px] font-bold
+        uppercase tracking-[4px] sm:text-[15px]"
       >
-        {/* Background Image */}
-        
-          <div
-            className="absolute inset-0 bg-[length:auto_100%] bg-right bg-no-repeat sm:bg-[length:100%_100%] sm:bg-center"
-            style={{
-              backgroundImage: `url(${callForPaperBg})`,
-            }}
-          />
+        Call for Papers
+      </p>
 
-        {/* Mobile Overlay */}
+      <h1
+        className="font-serif text-[32px]
+        font-bold leading-tight sm:text-[36px]
+        lg:text-[40px]"
+      >
+        Call for
+        <br />
+        Papers
+      </h1>
 
-        <div className="absolute inset-0 bg-gradient-to-r from-white/90 via-white/40 to-transparent md:hidden" />
+      <div
+        className="mt-4 h-[4px] w-[70px]
+        bg-gradient-to-r from-[#FFB800]
+        to-transparent"
+      />
 
-        <div className="relative z-10 mx-auto w-full max-w-7xl px-6 md:px-10 lg:px-14">
+    </motion.div>
+  </div>
 
-          <motion.div
-            initial={{ opacity: 0, x: -35 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.7 }}
-            className="max-w-[55%]"
-          >
-
-            <p className="mb-2 text-xs font-bold uppercase tracking-[4px] sm:text-sm md:text-lg">
-              Call for Papers
-            </p>
-
-            <h1 className="font-serif text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl">
-              Call for
-              <br />
-              Papers
-            </h1>
-
-            <div className="mt-5 h-[3px] w-20 bg-gradient-to-r from-[#FFAE00] to-transparent" />
-
-          </motion.div>
-
-        </div>
-
-      </section>
+</section>
 
 
       {/* BREADCRUMB */}
