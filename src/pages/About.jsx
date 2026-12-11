@@ -24,7 +24,7 @@ import {
   Leaf,
 } from "lucide-react";
 
-import aboutBg from "../assets/images/about-bg.png";
+import aboutBg from "../assets/images/about_bg.png";
 import aboutImg from "../assets/images/aboutimg.webp";
 import ctaBg from "../assets/images/about-cta.png";
 
