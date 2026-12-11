@@ -113,7 +113,7 @@ const Home = () => {
         <br className="hidden lg:block" /> Machine Learning
 
         <span className="mt-2 block text-[#00665F]">
-          AIML Nexus 2027
+          AIML IntelliSynora 2027
         </span>
       </h1>
 
@@ -272,7 +272,7 @@ const Home = () => {
             </h2>
 
             <p className="text-[14px] leading-[1.65] text-[#172033]">
-              AIML Nexus 2027 will bring together researchers, academicians and
+              AIML IntelliSynora 2027 will bring together researchers, academicians and
               industry professionals to exchange ideas, present research
               findings and explore emerging trends in artificial intelligence
               and machine learning.
@@ -501,7 +501,7 @@ const Home = () => {
               fontFamily: "Georgia, serif",
             }}
           >
-            Be Part of AIML Nexus 2027
+            Be Part of AIML IntelliSynora 2027
           </h2>
 
           <p className="mt-2 text-[14px] text-white sm:text-[15px] lg:text-[16px]">
