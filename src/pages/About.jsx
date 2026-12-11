@@ -218,7 +218,7 @@ const About = () => {
               fontFamily: "Georgia, serif",
             }}
           >
-            About AIML Nexus 2027
+            About AIML IntelliSynora 2027
           </h2>
 
           <span className="hidden h-[2px] w-24 bg-gradient-to-l from-transparent to-[#E5A000] sm:block" />
@@ -235,7 +235,7 @@ const About = () => {
             className="border-l-2 border-[#E5A000] pl-6 lg:pl-8"
           >
             <p className="text-[14px] leading-[1.65] text-[#172033]">
-              AIML Nexus 2027 is an international conference that brings
+              AIML IntelliSynora 2027 is an international conference that brings
               together researchers, academicians, industry professionals and
               students to exchange ideas, present research findings and discuss
               emerging trends in Artificial Intelligence and Machine Learning.
@@ -362,7 +362,7 @@ const About = () => {
         </div>
       </section>
 
-      {/* ================= WHY AIML NEXUS ================= */}
+      {/* ================= WHY AIML IntelliSynora ================= */}
 
       <section className="mx-auto max-w-[1440px] px-6 py-5 sm:px-10 lg:px-16">
         {/* Section Heading */}
@@ -383,7 +383,7 @@ const About = () => {
               fontFamily: "Georgia, serif",
             }}
           >
-            Why AIML Nexus 2027?
+            Why AIML IntelliSynora 2027?
           </h2>
 
           <span className="hidden h-[2px] w-20 bg-gradient-to-l from-transparent to-[#E5A000] sm:block" />
