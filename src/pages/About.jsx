@@ -117,7 +117,7 @@ const About = () => {
       {/* ================= HERO SECTION ================= */}
 
       <section
-        className="relative flex min-h-[240px] items-center bg-[#F5F9FA] bg-no-repeat sm:min-h-[270px] lg:min-h-[300px] xl:min-h-[330px]"
+        className="relative flex min-h-[240px] items-center bg-[#F5F9FA] bg-no-repeat sm:min-h-[270px] lg:min-h-[300px] xl:min-h-[380px]"
         style={{
           backgroundImage: `url(${aboutBg})`,
           backgroundSize: "100% 100%",
