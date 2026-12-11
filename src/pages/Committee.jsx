@@ -79,48 +79,65 @@ export default function Committee() {
   return (
     <main className="overflow-hidden bg-white text-[#08163D]">
 
-      {/* HERO SECTION */}
+    {/* ================= HERO SECTION ================= */}
 
-      <section
-        className="relative flex min-h-[210px] items-center
-        sm:min-h-[250px] lg:min-h-[300px]"
-        style={{
-          backgroundImage: `url(${committeeHero})`,
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-          backgroundRepeat: "no-repeat",
-        }}
+<section
+  className="relative flex min-h-[240px] items-center overflow-hidden
+  bg-[#F5F9FA] sm:min-h-[360px] lg:min-h-[380px]"
+>
+  {/* Background Image */}
+
+  <div
+    className="absolute inset-0 bg-no-repeat"
+    style={{
+      backgroundImage: `url(${committeeHero})`,
+      backgroundSize: "100% 100%",
+      backgroundPosition: "center top",
+    }}
+  />
+
+  {/* Mobile Overlay */}
+
+  <div
+    className="absolute inset-0 bg-gradient-to-r
+    from-white/95 via-white/70 to-transparent sm:hidden"
+  />
+
+  {/* Hero Content */}
+
+  <div
+    className="relative z-10 mx-auto w-full
+    max-w-[1280px] px-5 sm:px-8 lg:px-12"
+  >
+    <motion.div
+      initial={{ opacity: 0, x: -35 }}
+      animate={{ opacity: 1, x: 0 }}
+      transition={{ duration: 0.7 }}
+    >
+      <p
+        className="mb-2 text-[13px] font-bold
+        uppercase tracking-[4px] sm:text-[15px]"
       >
-        {/* Mobile overlay for text readability */}
-        <div className="absolute inset-0 bg-gradient-to-r
-        from-white/95 via-white/70 to-transparent sm:hidden" />
+        Conference
+      </p>
 
-        <div className="relative z-10 mx-auto w-full
-        max-w-[1280px] px-5 sm:px-8 lg:px-12">
+      <h1
+        className="font-serif text-[32px]
+        font-bold leading-tight sm:text-[36px]
+        lg:text-[40px]"
+      >
+        Committee
+      </h1>
 
-          <motion.div
-            initial={{ opacity: 0, x: -35 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.7 }}
-          >
-            <p className="mb-2 text-[13px] font-bold
-            uppercase tracking-[4px] sm:text-[15px]">
-              Conference
-            </p>
+      <div
+        className="mt-4 h-[4px] w-[70px]
+        bg-gradient-to-r from-[#FFB800] to-transparent"
+      />
 
-            <h1 className="font-serif text-[32px]
-            font-bold leading-tight sm:text-[36px]
-            lg:text-[40px]">
-              Committee
-            </h1>
+    </motion.div>
+  </div>
 
-            <div className="mt-4 h-[4px] w-[70px]
-            bg-gradient-to-r from-[#FFB800]
-            to-transparent" />
-          </motion.div>
-        </div>
-      </section>
-
+</section>
 
       {/* BREADCRUMB */}
 
