@@ -2,7 +2,7 @@
 // import { Mail, Phone, MapPin, MessageCircle, Link2, FileText, CalendarDays, UserPlus } from 'lucide-react';
 // import { Hero, Section, Intro, CTA, Action } from '../components/Design';
 // import { conference } from '../data/conferenceData';
-// export default function Contact(){const [checked,setChecked]=useState(false);return <><Hero image="contact" title="Contact Us" eyebrow="GET IN TOUCH"/><Section><Intro icon={MessageCircle} title="Contact Us">Have a question, need assistance or want to collaborate for {conference.shortName}? We are here to help you.</Intro></Section><Section><div className="two-panels contact-layout"><div><h2>Get in Touch</h2><p>Reach out to the conference secretariat for queries related to submission, registration, participation or collaboration.</p><div className="steps">{[{icon:Mail,title:'Email',text:conference.email},{icon:Phone,title:'Phone / WhatsApp',text:conference.phone},{icon:MapPin,title:'Conference Secretariat',text:conference.address}].map(({icon:Icon,title,text})=><div key={title}><Icon/><div><h3>{title}</h3><p>{text}</p></div></div>)}</div></div><div><h2>Send Us a Message</h2><form className="design-form plain" onSubmit={e=>{e.preventDefault();setChecked(true)}} onChange={()=>setChecked(false)}><div className="form-grid"><label>Full Name *<input required name="name"/></label><label>Email Address *<input required type="email" name="email"/></label></div><label>Affiliation / Organization<input name="affiliation"/></label><label>Subject<input required name="subject"/></label><label>Your Message *<textarea required minLength={10} rows={5} name="message"/></label><button className="action" type="submit">Validate Message</button><p className="muted">Form preview; email delivery is not connected.</p>{checked&&<p role="status">Message validated locally. No message has been sent.</p>}</form></div></div></Section><Section title="Useful Links"><div className="tiles three">{[{icon:FileText,title:'Call for Papers',to:'/call-for-papers'},{icon:UserPlus,title:'Registration',to:'/registration'},{icon:CalendarDays,title:'Important Dates',to:'/call-for-papers'}].map(({icon:Icon,title,to})=><div className="design-tile" key={title}><Icon className="tile-icon" size={32}/><Action to={to} outline>{title}</Action></div>)}</div></Section><CTA title={`Stay Connected with ${conference.shortName}`} secondary="Call for Papers" secondaryTo="/call-for-papers"/></>}
+// export default function Contact(){const [checked,setChecked]=useState(false);return <><Hero image="contact" title="Contact Us" eyebrow="GET IN TOUCH"/><Section><Intro icon={MessageCircle} title="Contact Us">Have a question, need assistance or want to collaborate for {conference.shortName}? We are here to help you.</Intro></Section><Section><div className="two-panels contact-layout"><div><h2>Get in Touch</h2><p>Contact the secretariat for author guidelines, submission status, reviewer feedback, registration and confirmed journal publication details.</p><div className="steps">{[{icon:Mail,title:'Email',text:conference.email},{icon:Phone,title:'Phone / WhatsApp',text:conference.phone},{icon:MapPin,title:'Conference Secretariat',text:conference.address}].map(({icon:Icon,title,text})=><div key={title}><Icon/><div><h3>{title}</h3><p>{text}</p></div></div>)}</div></div><div><h2>Send Us a Message</h2><form className="design-form plain" onSubmit={e=>{e.preventDefault();setChecked(true)}} onChange={()=>setChecked(false)}><div className="form-grid"><label>Full Name *<input required name="name"/></label><label>Email Address *<input required type="email" name="email"/></label></div><label>Affiliation / Organization<input name="affiliation"/></label><label>Subject<input required name="subject"/></label><label>Your Message *<textarea required minLength={10} rows={5} name="message"/></label><button className="action" type="submit">Validate Message</button><p className="muted">Form preview; email delivery is not connected.</p>{checked&&<p role="status">Message validated locally. No message has been sent.</p>}</form></div></div></Section><Section title="Useful Links"><div className="tiles three">{[{icon:FileText,title:'Call for Papers',to:'/call-for-papers'},{icon:UserPlus,title:'Registration',to:'/registration'},{icon:CalendarDays,title:'Important Dates',to:'/call-for-papers'}].map(({icon:Icon,title,to})=><div className="design-tile" key={title}><Icon className="tile-icon" size={32}/><Action to={to} outline>{title}</Action></div>)}</div></Section><CTA title={`Stay Connected with ${conference.shortName}`} secondary="Call for Papers" secondaryTo="/call-for-papers"/></>}
 
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
@@ -26,7 +26,7 @@ import contactBg from "../assets/images/contact-bg.png";
 import ctaBg from "../assets/images/about-cta.png";
 
 export default function Contact() {
-  const email = "info@aimlnexus2027.org";
+  const email = "";
 
   const fadeUp = {
     hidden: { opacity: 0, y: 25 },
@@ -52,6 +52,7 @@ Message:
 ${data.get("message")}
     `;
 
+    if (!email) { window.alert("Conference email is not yet confirmed. Please use the listed phone contact."); return; }
     window.location.href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   };
 
@@ -60,8 +61,8 @@ ${data.get("message")}
       {/* ================= HERO SECTION ================= */}
 
       <section
-        className="relative flex min-h-[240px] items-center overflow-hidden
-  bg-[#F5F9FA] sm:min-h-[360px] lg:min-h-[380px]"
+        className="relative flex min-h-[210px] items-center overflow-hidden
+  bg-[#F5F9FA] sm:min-h-[250px] lg:min-h-[300px]"
       >
         {/* Background Image */}
 
@@ -162,8 +163,7 @@ ${data.get("message")}
           <div className="m-5 hidden h-14 w-[2px] shrink-0 bg-[#FFB000] md:block" />
 
           <p className="px-6 pb-6 pt-4 text-sm leading-relaxed md:flex-1 md:py-5 md:pr-8 md:text-base">
-            Have a question, need assistance or want to collaborate for
-            IntelliSynora 2027? We are here to help you.
+            Contact the IntelliSynora 2027 secretariat for manuscript submissions, peer review, journal publication enquiries and conference participation.
           </p>
         </motion.div>
       </section>
@@ -187,8 +187,7 @@ ${data.get("message")}
             </h2>
 
             <p className="mb-8 mt-5 pl-1 text-base leading-relaxed md:pl-6">
-              Reach out to the conference secretariat for queries related to
-              submission, registration, participation or collaboration.
+              Contact the secretariat for author guidelines, submission status, reviewer feedback, registration and confirmed journal publication details.
             </p>
 
             {/* EMAIL */}
@@ -202,10 +201,10 @@ ${data.get("message")}
                 <h3 className="mb-1 font-serif text-xl font-bold">Email</h3>
 
                 <a
-                  href={`mailto:${email}`}
+                  href={email ? `mailto:${email}` : undefined}
                   className="break-all text-sm transition-colors hover:text-[#008477] md:text-base"
                 >
-                  {email}
+                  {email || "To be announced"}
                 </a>
               </div>
             </div>
@@ -436,8 +435,7 @@ ${data.get("message")}
           </h2>
 
           <p className="mx-auto mt-3 max-w-3xl text-sm leading-relaxed text-white md:text-base">
-            Get the latest updates on submissions, speakers, events and
-            important announcements.
+            Request updates on submission deadlines, peer review, journal partners and conference announcements.
           </p>
 
           <div className="mt-6 flex flex-col items-center justify-center gap-4 sm:flex-row">
@@ -450,7 +448,7 @@ ${data.get("message")}
             </Link>
 
             <a
-              href={`mailto:${email}?subject=${encodeURIComponent("Subscribe for Conference Updates")}`}
+              href={email ? `mailto:${email}?subject=${encodeURIComponent("Subscribe for Conference Updates")}` : undefined}
               className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-white bg-transparent px-7 py-3 font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:text-[#005B60] sm:w-auto"
             >
               <Bell size={20} />

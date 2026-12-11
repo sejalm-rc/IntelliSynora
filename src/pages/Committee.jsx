@@ -1,7 +1,7 @@
 // import { Users, Crown, ClipboardCheck, Settings, UserRoundCheck, GraduationCap, Network, ChartNoAxesColumn, Globe } from 'lucide-react';
 // import { Hero, Section, Tile, Intro, CTA } from '../components/Design';
 // import { conference } from '../data/conferenceData';
-// export default function Committee(){return <><Hero image="committee" title="Committee"/><Section><Intro icon={Users} title="Conference Committees">{conference.shortName} aims to bring together academicians, researchers and industry experts to provide academic oversight and organizational support for the conference.</Intro></Section><Section title="Organizing Committee"><div className="tiles three">{[{icon:Crown,title:'Conference Chair',text:'Overall leadership and academic direction'},{icon:Users,title:'Conference Co-Chair',text:'Support the chair and coordinate key conference activities'},{icon:ClipboardCheck,title:'Organizing Secretary',text:'Coordinate operations, communication and logistics'}].map(x=><Tile key={x.title} {...x} badge/>)}</div><p className="muted center">Committee member names to be announced.</p></Section><Section title="Steering Committee"><Intro icon={Settings} title="Strategic Guidance">Provides strategic guidance, supports academic quality and long-term collaboration.</Intro></Section><Section title="Advisory Committee"><Intro icon={UserRoundCheck} title="Expert Guidance">Provides guidance on conference themes, tracks and emerging research directions.</Intro><div className="tiles five mt-6">{[{icon:GraduationCap,title:'Academic Leadership'},{icon:Users,title:'Domain Experts'},{icon:Network,title:'Industry Representatives'},{icon:ChartNoAxesColumn,title:'Research Mentors'},{icon:Globe,title:'International Collaborators'}].map(x=><Tile key={x.title} {...x} badge/>)}</div></Section><CTA title="Join the Conference Community" description="Be part of a global platform for research, innovation and collaboration."/></>}
+// export default function Committee(){return <><Hero image="committee" title="Committee"/><Section><Intro icon={Users} title="Conference Committees">{conference.shortName} aims to bring together academicians, researchers and industry experts to provide academic oversight and organizational support for the conference.</Intro></Section><Section title="Organizing Committee"><div className="tiles three">{[{icon:Crown,title:'Conference Chair',text:'Academic leadership, research quality and conference integrity'},{icon:Users,title:'Conference Co-Chair',text:'Support the chair and coordinate key conference activities'},{icon:ClipboardCheck,title:'Organizing Secretary',text:'Coordinate operations, communication and logistics'}].map(x=><Tile key={x.title} {...x} badge/>)}</div><p className="muted center">Committee member names to be announced.</p></Section><Section title="Steering Committee"><Intro icon={Settings} title="Strategic Guidance">Provides strategic guidance, supports academic quality and long-term collaboration.</Intro></Section><Section title="Advisory Committee"><Intro icon={UserRoundCheck} title="Expert Guidance">Provides guidance on conference themes, tracks and emerging research directions.</Intro><div className="tiles five mt-6">{[{icon:GraduationCap,title:'Academic Leadership'},{icon:Users,title:'Domain Experts'},{icon:Network,title:'Industry Representatives'},{icon:ChartNoAxesColumn,title:'Research Mentors'},{icon:Globe,title:'International Collaborators'}].map(x=><Tile key={x.title} {...x} badge/>)}</div></Section><CTA title="Join the Conference Community" description="Be part of a global platform for research, innovation and collaboration."/></>}
 
 
 
@@ -37,7 +37,7 @@ export default function Committee() {
     {
       icon: Crown,
       title: "Conference Chair",
-      description: "Overall leadership and academic direction",
+      description: "Academic leadership, research quality and conference integrity",
     },
     {
       icon: Users,
@@ -82,8 +82,8 @@ export default function Committee() {
     {/* ================= HERO SECTION ================= */}
 
 <section
-  className="relative flex min-h-[240px] items-center overflow-hidden
-  bg-[#F5F9FA] sm:min-h-[360px] lg:min-h-[380px]"
+  className="relative flex min-h-[210px] items-center overflow-hidden
+  bg-[#F5F9FA] sm:min-h-[250px] lg:min-h-[300px]"
 >
   {/* Background Image */}
 
@@ -203,11 +203,7 @@ export default function Committee() {
             shrink-0 bg-[#FFB800] md:block" />
 
             <p className="text-[14px] leading-[1.7]">
-              IntelliSynora 2027 is guided by a distinguished
-              team of academicians, researchers and industry
-              experts who provide strategic direction,
-              academic oversight and organizational support
-              for the conference.
+              The IntelliSynora 2027 committee structure supports academic oversight, technical program development, fair peer review and publication coordination. Confirmed committee members will be announced separately.
             </p>
 
           </div>
@@ -458,9 +454,7 @@ export default function Committee() {
 
             <p className="text-center text-[14px]
             leading-[1.7] sm:text-left">
-              A panel of eminent experts who offer valuable
-              guidance on the conference theme, tracks and
-              emerging research directions.
+              The advisory committee will provide guidance on research tracks, emerging AIML methods, reviewer expertise and ethical scholarly practices.
             </p>
 
           </motion.div>

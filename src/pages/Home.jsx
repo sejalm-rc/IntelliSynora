@@ -2,7 +2,7 @@
 // import { Hero, Section, Split, Strip, Tile, CTA, Action } from '../components/Design';
 // import { conference, importantDates } from '../data/conferenceData';
 // import { homeTracks } from '../data/designData';
-// export default function Home(){return <><Hero home image="home" eyebrow="INTERNATIONAL CONFERENCE ON" title={<>Artificial Intelligence and Machine Learning <span className="teal-text">{conference.shortName}</span></>}><p className="hero-theme">{conference.theme}</p><div className="actions"><Action to="/submit-paper">Submit Your Paper</Action><Action outline>Register Now</Action></div></Hero><div className="container-page home-facts"><Strip items={[{icon:CalendarDays,title:'Conference Dates',text:conference.dateText},{icon:MapPin,title:'Venue',text:conference.location},{icon:Users,title:'Conference Format',text:'To Be Announced'}]}/></div><Section><Split title="A Platform for AI and ML Research and Innovation" eyebrow="ABOUT THE CONFERENCE" image="research" reverse><p>{conference.shortName} will bring together researchers, academicians and industry professionals to exchange ideas, present research findings and explore emerging trends in artificial intelligence and machine learning.</p><Action to="/about" outline>Learn More</Action></Split></Section><Section title="Conference Tracks"><div className="tiles six">{homeTracks.map(({icon,title})=><Tile key={title} icon={icon} title={title}/>)}</div><div className="center-action"><Action to="/conference-tracks" outline>View All Tracks</Action></div></Section><Section title="Important Dates"><div className="date-line">{importantDates.map(d=><div key={d.label}><strong>{d.label}</strong><p>{d.date}</p></div>)}</div></Section><Section><Split title="Contribute Your Research" eyebrow="CALL FOR PAPERS" image="books"><p>We invite original and high-quality research papers from researchers, faculty members, industry professionals and postgraduate students in AI, Machine Learning and related technologies.</p><Action to="/submit-paper">Submit Your Paper</Action></Split></Section><CTA/></>}
+// export default function Home(){return <><Hero home image="home" eyebrow="INTERNATIONAL CONFERENCE ON" title={<>Artificial Intelligence and Machine Learning <span className="teal-text">{conference.shortName}</span></>}><p className="hero-theme">{conference.theme}</p><div className="actions"><Action to="/submit-paper">Submit Your Paper</Action><Action outline>Register Now</Action></div></Hero><div className="container-page home-facts"><Strip items={[{icon:CalendarDays,title:'Conference Dates',text:conference.dateText},{icon:MapPin,title:'Venue',text:conference.location},{icon:Users,title:'Conference Format',text:'To Be Announced'}]}/></div><Section><Split title="A Platform for Peer-Reviewed AI and ML Research" eyebrow="ABOUT THE CONFERENCE" image="research" reverse><p>{conference.shortName} will bring together researchers, academicians and industry professionals to exchange ideas, present research findings and explore emerging trends in artificial intelligence and machine learning.</p><Action to="/about" outline>Learn More</Action></Split></Section><Section title="Conference Tracks"><div className="tiles six">{homeTracks.map(({icon,title})=><Tile key={title} icon={icon} title={title}/>)}</div><div className="center-action"><Action to="/conference-tracks" outline>View All Tracks</Action></div></Section><Section title="Important Dates"><div className="date-line">{importantDates.map(d=><div key={d.label}><strong>{d.label}</strong><p>{d.date}</p></div>)}</div></Section><Section><Split title="Contribute Your Research" eyebrow="CALL FOR PAPERS" image="books"><p>We invite original and high-quality research papers from researchers, faculty members, industry professionals and postgraduate students in AI, Machine Learning and related technologies.</p><Action to="/submit-paper">Submit Your Paper</Action></Split></Section><CTA/></>}
 
 import React from "react";
 import { Link } from "react-router-dom";
@@ -113,7 +113,7 @@ const Home = () => {
         <br className="hidden lg:block" /> Machine Learning
 
         <span className="mt-2 block text-[#00665F]">
-          AIML IntelliSynora 2027
+          IntelliSynora 2027
         </span>
       </h1>
 
@@ -268,14 +268,11 @@ const Home = () => {
                 fontFamily: "Georgia, serif",
               }}
             >
-              A Platform for AI and ML Research and Innovation
+              A Platform for Peer-Reviewed AI and ML Research
             </h2>
 
             <p className="text-[14px] leading-[1.65] text-[#172033]">
-              AIML IntelliSynora 2027 will bring together researchers, academicians and
-              industry professionals to exchange ideas, present research
-              findings and explore emerging trends in artificial intelligence
-              and machine learning.
+              IntelliSynora 2027 brings together researchers, faculty, students and industry professionals to present original AI and ML research, receive expert feedback and explore peer-reviewed journal publication opportunities.
             </p>
 
             <Link
@@ -439,10 +436,7 @@ const Home = () => {
             </h2>
 
             <p className="max-w-[560px] text-[14px] leading-[1.65] text-[#172033]">
-              We invite original and high-quality research papers from
-              researchers, faculty members, industry professionals and
-              postgraduate students in the areas of AI, Machine Learning and
-              related technologies.
+              Submit original research in AI, machine learning and related disciplines. Manuscripts undergo conference peer review; eligible papers may be considered for journal publication, subject to the journal’s independent editorial and review requirements.
             </p>
 
             <Link
@@ -501,11 +495,11 @@ const Home = () => {
               fontFamily: "Georgia, serif",
             }}
           >
-            Be Part of AIML IntelliSynora 2027
+            Be Part of IntelliSynora 2027
           </h2>
 
           <p className="mt-2 text-[14px] text-white sm:text-[15px] lg:text-[16px]">
-            Join the global dialogue on AI and Machine Learning.
+            Present your research, engage with experts and explore responsible scholarly publication.
           </p>
 
           <div className="mt-5 flex flex-wrap items-center justify-center gap-4">

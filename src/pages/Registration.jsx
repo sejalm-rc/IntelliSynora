@@ -67,9 +67,9 @@ export default function Registration() {
   const benefits = [
     "Access to all conference sessions",
     "Conference kit and e-certificate",
-    "Proceedings / Abstract Book",
+    "Conference research materials (subject to confirmation)",
     "Networking and collaboration opportunities",
-    "Refreshments during the conference",
+    "On-site facilities, subject to confirmed format",
   ];
 
   const steps = [
@@ -90,8 +90,8 @@ export default function Registration() {
   const notes = [
     "Registration is mandatory for all authors and attendees.",
     "At least one author must register for each accepted paper.",
-    "Registration fees are non-refundable.",
-    "Group registration discounts are available for institutions (on request).",
+    "Confirm the applicable refund policy before payment.",
+    "Journal publication charges, if applicable, are separate and will be disclosed before commitment. Registration does not guarantee publication.",
   ];
 
   return (
@@ -99,8 +99,8 @@ export default function Registration() {
       {/* ================= HERO SECTION ================= */}
 
       <section
-        className="relative flex min-h-[240px] items-center overflow-hidden
-  bg-[#F5F9FA] sm:min-h-[360px] lg:min-h-[380px]"
+        className="relative flex min-h-[210px] items-center overflow-hidden
+  bg-[#F5F9FA] sm:min-h-[250px] lg:min-h-[300px]"
       >
         {/* Background Image */}
 
@@ -203,9 +203,7 @@ export default function Registration() {
 
             <div className="mx-5 mb-5 md:my-5 md:ml-0 md:border-l-2 border-[#FFB000] md:pl-7 pr-5 text-center md:text-left">
               <p className="text-sm lg:text-base leading-relaxed">
-                Secure your participation at IntelliSynora 2027 and join a
-                global forum for research, innovation and collaboration in
-                Artificial Intelligence and Machine Learning.
+                Register to present accepted AIML research or attend technical sessions and scholarly discussions. Author registration follows the conference acceptance decision.
               </p>
             </div>
           </div>

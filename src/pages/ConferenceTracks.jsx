@@ -53,49 +53,49 @@ const ConferenceTracks = () => {
       icon: Brain,
       title: "Artificial Intelligence",
       description:
-        "AI methods, applications and real-world solutions.",
+        "Intelligent agents, knowledge representation, reasoning, planning and decision support.",
     },
     {
       icon: Cpu,
       title: "Machine Learning",
       description:
-        "Learning algorithms, models and intelligent systems.",
+        "Supervised, unsupervised and reinforcement learning, optimization and model evaluation.",
     },
     {
       icon: Database,
       title: "Data Science & Analytics",
       description:
-        "Data-driven insights, big data and predictive analytics.",
+        "Data mining, big data, predictive analytics, time-series analysis and data quality.",
     },
     {
       icon: Settings,
       title: "Intelligent Systems",
       description:
-        "Smart systems, automation and decision support.",
+        "Edge AI, IoT, multi-agent systems, intelligent automation and decision support.",
     },
     {
       icon: Network,
       title: "Deep Learning & Neural Networks",
       description:
-        "Advanced learning architectures and AI innovation.",
+        "Neural networks, generative AI, large language models, NLP and computer vision.",
     },
     {
       icon: Monitor,
       title: "AI in Real-World Applications",
       description:
-        "Domain-specific applications across industry, healthcare, education and more.",
+        "AI applications in healthcare, education, finance, agriculture, industry and cybersecurity.",
     },
     {
       icon: Leaf,
       title: "Trustworthy & Sustainable AI",
       description:
-        "Ethical, responsible and sustainable AI solutions.",
+        "Explainable AI, fairness, privacy, robustness, AI governance and energy-efficient learning.",
     },
     {
       icon: Bot,
       title: "Robotics & Automation",
       description:
-        "Intelligent robots, autonomous systems and industrial automation.",
+        "Robot learning, autonomous navigation, human-robot interaction and industrial automation.",
     },
   ];
 
@@ -271,12 +271,7 @@ const ConferenceTracks = () => {
 
             <p className="text-[14px] leading-[1.65] text-[#172033]">
 
-              IntelliSynora 2027 brings together research and
-              practice across the broad spectrum of Artificial
-              Intelligence and Machine Learning. The conference
-              features a set of thematic tracks designed to
-              foster high-quality, interdisciplinary research,
-              innovation and real-world impact.
+              IntelliSynora 2027 welcomes original theoretical, experimental and applied AI and ML research. Authors should select the track closest to their contribution and demonstrate methodological rigor, relevant evaluation and clear research significance.
 
             </p>
 

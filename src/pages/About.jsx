@@ -2,7 +2,7 @@
 // import { Hero, Section, Split, Tile, Strip, CTA } from '../components/Design';
 // import { conference } from '../data/conferenceData';
 // import { benefits } from '../data/designData';
-// export default function About(){return <><Hero image="about" eyebrow="ABOUT THE CONFERENCE" title={<>About <span className="block">{conference.shortName}</span></>}/><Section title={`About ${conference.shortName}`}><Split image="campus"><p>{conference.shortName} is an international conference that brings together researchers, academicians, industry professionals and students to exchange ideas, present research findings and discuss emerging trends in Artificial Intelligence and Machine Learning.</p><p>The conference aims to foster collaboration, inspire innovation and promote the development of intelligent and sustainable solutions for real-world challenges.</p></Split><div className="vision-grid"><Tile icon={Target} title="Vision" text="To be a global platform for advancing research, innovation and responsible applications of AI and Machine Learning."/><Tile icon={Flag} title="Mission" text="Bring together diverse stakeholders, promote high-quality research, encourage collaboration and support impactful, sustainable AI and ML solutions."/></div></Section><Section title={`Why ${conference.shortName}?`}><div className="tiles four">{benefits.map(x=><Tile key={x.title} {...x}/>)}</div></Section><Section title="Our Organizing Institutions"><div className="tiles four">{['Host Institution','Academic Partner','International Partner','Technical Partner'].map(x=><Tile key={x} icon={Building2} title={x} text="To Be Announced"/>)}</div></Section><Section title="Key Focus Areas"><Strip items={[{icon:Cpu,title:'AI Technologies'},{icon:Layers,title:'Machine Learning'},{icon:Database,title:'Data Science & Analytics'},{icon:Settings,title:'Intelligent Systems'},{icon:Network,title:'Real-World Applications'},{icon:Leaf,title:'Ethical & Sustainable AI'}]}/></Section><CTA/></>}
+// export default function About(){return <><Hero image="about" eyebrow="ABOUT THE CONFERENCE" title={<>About <span className="block">{conference.shortName}</span></>}/><Section title={`About ${conference.shortName}`}><Split image="campus"><p>{conference.shortName} is an international conference that brings together researchers, academicians, industry professionals and students to exchange ideas, present research findings and discuss emerging trends in Artificial Intelligence and Machine Learning.</p><p>The conference promotes rigorous research, reproducible methods and ethical publication. Eligible manuscripts may be considered for peer-reviewed journal publication, subject to journal scope, editorial assessment and independent peer review.</p></Split><div className="vision-grid"><Tile icon={Target} title="Vision" text="To advance credible, peer-reviewed AI and ML research and responsible intelligent technologies through international scholarly exchange."/><Tile icon={Flag} title="Mission" text="Bring together diverse stakeholders, promote high-quality research, encourage collaboration and support impactful, sustainable AI and ML solutions."/></div></Section><Section title={`Why ${conference.shortName}?`}><div className="tiles four">{benefits.map(x=><Tile key={x.title} {...x}/>)}</div></Section><Section title="Our Organizing Institutions"><div className="tiles four">{['Host Institution','Academic Partner','International Partner','Technical Partner'].map(x=><Tile key={x} icon={Building2} title={x} text="To Be Announced"/>)}</div></Section><Section title="Key Focus Areas"><Strip items={[{icon:Cpu,title:'AI Technologies'},{icon:Layers,title:'Machine Learning'},{icon:Database,title:'Data Science & Analytics'},{icon:Settings,title:'Intelligent Systems'},{icon:Network,title:'Real-World Applications'},{icon:Leaf,title:'Ethical & Sustainable AI'}]}/></Section><CTA/></>}
 
 import React from "react";
 import { Link } from "react-router-dom";
@@ -218,7 +218,7 @@ const About = () => {
               fontFamily: "Georgia, serif",
             }}
           >
-            About AIML IntelliSynora 2027
+            About IntelliSynora 2027
           </h2>
 
           <span className="hidden h-[2px] w-24 bg-gradient-to-l from-transparent to-[#E5A000] sm:block" />
@@ -235,16 +235,11 @@ const About = () => {
             className="border-l-2 border-[#E5A000] pl-6 lg:pl-8"
           >
             <p className="text-[14px] leading-[1.65] text-[#172033]">
-              AIML IntelliSynora 2027 is an international conference that brings
-              together researchers, academicians, industry professionals and
-              students to exchange ideas, present research findings and discuss
-              emerging trends in Artificial Intelligence and Machine Learning.
+              IntelliSynora 2027 is an international peer-reviewed research conference dedicated to Artificial Intelligence and Machine Learning. It provides a forum for researchers, faculty, students and practitioners to present original studies, discuss emerging methods and receive scholarly feedback.
             </p>
 
             <p className="mt-4 text-[14px] leading-[1.65] text-[#172033]">
-              The conference aims to foster collaboration, inspire innovation
-              and promote the development of intelligent and sustainable
-              solutions for real-world challenges.
+              The conference promotes rigorous research, reproducible methods and ethical publication. Eligible manuscripts may be considered for peer-reviewed journal publication, subject to journal scope, editorial assessment and independent peer review.
             </p>
           </motion.div>
 
@@ -309,8 +304,7 @@ const About = () => {
               <div className="mb-3 mt-2 h-[2px] w-12 bg-gradient-to-r from-[#E5A000] to-transparent" />
 
               <p className="text-[14px] leading-[1.65] text-[#172033]">
-                To be a global platform for advancing research, innovation and
-                responsible applications of AI and Machine Learning.
+                To advance credible, peer-reviewed AI and ML research and responsible intelligent technologies through international scholarly exchange.
               </p>
             </div>
           </motion.div>
@@ -353,9 +347,7 @@ const About = () => {
               <div className="mb-3 mt-2 h-[2px] w-12 bg-gradient-to-r from-[#E5A000] to-transparent" />
 
               <p className="text-[14px] leading-[1.65] text-[#172033]">
-                To bring together diverse stakeholders, promote high-quality
-                research, encourage collaboration and support the development of
-                impactful, sustainable AI and ML solutions.
+                To encourage original research, constructive peer review, ethical scholarly communication and interdisciplinary collaboration in AI and ML.
               </p>
             </div>
           </motion.div>
@@ -383,7 +375,7 @@ const About = () => {
               fontFamily: "Georgia, serif",
             }}
           >
-            Why AIML IntelliSynora 2027?
+            Why IntelliSynora 2027?
           </h2>
 
           <span className="hidden h-[2px] w-20 bg-gradient-to-l from-transparent to-[#E5A000] sm:block" />

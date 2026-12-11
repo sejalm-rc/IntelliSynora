@@ -16,7 +16,7 @@ export const conference = {
   tagline: "Connecting Intelligence. Advancing Innovation.",
   theme: "Advancing Intelligent Systems for a Smarter and Sustainable Future.",
   intro:
-    "A forum for researchers, academicians, industry professionals and students to share research, exchange ideas and build collaborations across artificial intelligence and machine learning.",
+    "An international peer-reviewed conference for original AI and ML research, scholarly exchange and responsible journal publication opportunities.",
 
   // Countdown: use an ISO date such as "2027-03-18T09:00:00".
   // While this is empty, the countdown shows "Coming Soon".
@@ -115,7 +115,7 @@ export const reviewSteps = [
 ];
 
 export const publicationNotes = [
-  "All submissions go through peer review. Acceptance depends on the reviewers' evaluation.",
+  "Eligible submissions undergo expert peer review. Journal acceptance is a separate editorial decision.",
   "Publication partners and indexing details will be announced only after they are confirmed.",
   "Selected papers may be invited to extended versions in partner journals or proceedings, subject to those publishers' own review.",
 ];

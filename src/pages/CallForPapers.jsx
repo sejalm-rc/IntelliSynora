@@ -2,7 +2,7 @@
 // import { Hero, Section, Tile, Intro, CTA, Action } from '../components/Design';
 // import { researchTracks, submissionSteps } from '../data/designData';
 // import { conference, importantDates, submissionGuidelines } from '../data/conferenceData';
-// export default function CallForPapers(){return <><Hero image="papers" title="Call for Papers" eyebrow="RESEARCH & INNOVATION"/><Section><Intro icon={Megaphone} title="Call for Papers">{conference.shortName} invites original, high-quality research papers from academicians, researchers, industry professionals and postgraduate students on themes related to AI and Machine Learning.</Intro></Section><Section title="Topics of Interest"><div className="tiles four">{researchTracks.map(({icon,title})=><Tile key={title} icon={icon} title={title}/>)}</div></Section><Section><div className="two-panels"><div><h2>Paper Submission</h2><div className="steps">{submissionSteps.map(({icon:Icon,title,text})=><div key={title}><Icon/><div><h3>{title}</h3><p>{text}</p></div></div>)}</div><Action to="/submit-paper">Submit Your Paper</Action></div><div><h2>Important Dates</h2><div className="deadlines">{importantDates.map(d=><div key={d.label}><CalendarDays size={21}/><strong>{d.label}</strong><span>{d.date}</span></div>)}</div></div></div></Section><Section title="Submission Guidelines"><div className="guidelines" id="guidelines"><Info size={32}/><ul>{submissionGuidelines.map(x=><li key={x}>{x}</li>)}</ul></div></Section><CTA title="Submit Your Research" description="Share your ideas, methods and findings with a global research community." primary="Submit Your Paper" to="/submit-paper" secondary="Contact Us" secondaryTo="/contact"/></>}
+// export default function CallForPapers(){return <><Hero image="papers" title="Call for Papers" eyebrow="RESEARCH & INNOVATION"/><Section><Intro icon={Megaphone} title="Call for Papers">{conference.shortName} invites original, high-quality research papers from academicians, researchers, industry professionals and postgraduate students on themes related to AI and Machine Learning.</Intro></Section><Section title="Topics of Interest"><div className="tiles four">{researchTracks.map(({icon,title})=><Tile key={title} icon={icon} title={title}/>)}</div></Section><Section><div className="two-panels"><div><h2>Paper Submission</h2><div className="steps">{submissionSteps.map(({icon:Icon,title,text})=><div key={title}><Icon/><div><h3>{title}</h3><p>{text}</p></div></div>)}</div><Action to="/submit-paper">Submit Your Paper</Action></div><div><h2>Important Dates</h2><div className="deadlines">{importantDates.map(d=><div key={d.label}><CalendarDays size={21}/><strong>{d.label}</strong><span>{d.date}</span></div>)}</div></div></div></Section><Section title="Submission Guidelines"><div className="guidelines" id="guidelines"><Info size={32}/><ul>{submissionGuidelines.map(x=><li key={x}>{x}</li>)}</ul></div></Section><CTA title="Submit Your Research" description="Share original AIML research and receive scholarly feedback through the conference review process." primary="Submit Your Paper" to="/submit-paper" secondary="Contact Us" secondaryTo="/contact"/></>}
 
 
 import { motion } from "framer-motion";
@@ -78,19 +78,19 @@ export default function CallForPapers() {
     {
       title: "Prepare Your Manuscript",
       description:
-        "Follow the author guidelines and prescribed format.",
+        "Prepare a complete manuscript with methods, results, limitations and references.",
       icon: FilePenLine,
     },
     {
       title: "Submit Online",
       description:
-        "Upload your manuscript through the conference submission portal.",
+        "Submit through the official portal once it is announced.",
       icon: Upload,
     },
     {
       title: "Receive Confirmation",
       description:
-        "Get an acknowledgement of your submission via email.",
+        "Receive acknowledgement and await screening, expert review and the editorial decision.",
       icon: MailCheck,
     },
   ];
@@ -119,10 +119,13 @@ export default function CallForPapers() {
   ];
 
   const guidelines = [
-    "Original and unpublished work.",
-    "Relevant to the conference themes and tracks.",
-    "Follow the prescribed formatting and length requirements.",
-    "All submissions will undergo a peer-review process.",
+    "Submit original, unpublished work that is not under consideration elsewhere.",
+    "Select a relevant AIML track and explain the research gap and contribution.",
+    "Follow the confirmed template and disclose funding, conflicts and relevant ethics approvals.",
+    "All eligible submissions undergo expert peer review; revise in response to reviewer feedback.",
+    "Report datasets, baselines, evaluation metrics and limitations where applicable.",
+    "Ensure genuine authorship, accurate citations and appropriate disclosure of AI tool use.",
+    "At least one author of an accepted paper must register and present.",
   ];
 
   return (
@@ -131,8 +134,8 @@ export default function CallForPapers() {
      {/* ================= HERO SECTION ================= */}
 
 <section
-  className="relative flex min-h-[240px] items-center overflow-hidden
-  bg-[#F5F9FA] sm:min-h-[360px] lg:min-h-[380px]"
+  className="relative flex min-h-[210px] items-center overflow-hidden
+  bg-[#F5F9FA] sm:min-h-[250px] lg:min-h-[300px]"
 >
   {/* Background Image */}
 
@@ -259,11 +262,7 @@ export default function CallForPapers() {
 
           <p className="px-6 pb-6 pt-4 text-sm leading-relaxed md:flex-1 md:py-5 md:pr-8 md:text-base">
 
-            IntelliSynora 2027 invites original, high-quality
-            research papers from academicians, researchers,
-            industry professionals and postgraduate students
-            on themes related to Artificial Intelligence
-            and Machine Learning.
+            IntelliSynora 2027 invites original theoretical, experimental and applied research in Artificial Intelligence and Machine Learning. Submissions are evaluated through peer review for originality, technical merit, relevance and clarity. Eligible papers may be considered for peer-reviewed journal publication.
 
           </p>
 
@@ -535,6 +534,15 @@ export default function CallForPapers() {
       </section>
 
 
+      <section className="mx-auto max-w-7xl px-5 pb-12 md:px-10 lg:px-12">
+        <motion.div variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }} className="rounded-[26px] border border-teal-100 bg-[#F5F9FA] p-6 md:p-9">
+          <h2 className="mb-4 border-l-[3px] border-[#FFB800] pl-4 font-serif text-2xl font-bold md:text-3xl">Peer Review &amp; Journal Publication</h2>
+          <p className="mb-5 text-sm leading-relaxed md:text-base">Manuscripts are screened for scope, originality and research integrity before expert review. Reviewers assess methodology, evidence, contribution and clarity. Decisions may include acceptance, revision or rejection.</p>
+          <h3 className="mb-2 font-serif text-xl font-bold">Journal Publication Opportunities</h3>
+          <p className="text-sm leading-relaxed md:text-base">Eligible papers may be considered for publication in peer-reviewed journals. Journal names, publication charges and indexing information will be announced after confirmation. Conference acceptance, registration or presentation does not guarantee journal acceptance or indexing. Journal editorial decisions remain independent.</p>
+        </motion.div>
+      </section>
+
       {/* CTA SECTION */}
 
       <section
@@ -567,8 +575,7 @@ export default function CallForPapers() {
 
           <p className="mx-auto mt-3 max-w-3xl text-sm leading-relaxed md:text-base">
 
-            Share your ideas, methods and findings with a
-            global research community.
+            Share original AIML research and receive scholarly feedback through the conference review process.
 
           </p>
 
