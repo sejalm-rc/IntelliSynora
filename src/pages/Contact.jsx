@@ -428,7 +428,9 @@ ${data.get("message")}
           transition={{ duration: 0.6 }}
           className="relative z-10 mx-auto max-w-5xl"
         >
-          <h2 className="font-serif text-3xl font-bold leading-tight md:text-4xl">
+
+          <h2 className="font-serif text-3xl font-bold leading-tight md:text-4xl text-white">
+
             Stay Connected with{" "}
             <span className="text-[#FFD34F]">IntelliSynora 2027</span>
           </h2>

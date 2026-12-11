@@ -35,7 +35,7 @@ export const conference = {
 };
 
 export const navLinks = [
-  { label: "Home", to: "/" },
+  
   { label: "About", to: "/about" },
   { label: "Conference Tracks", to: "/conference-tracks" },
   { label: "Committee", to: "/committee" },
