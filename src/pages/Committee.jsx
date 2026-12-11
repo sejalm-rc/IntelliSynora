@@ -537,7 +537,7 @@ export default function Committee() {
 
           <h2 className="font-serif text-[26px]
           font-bold leading-tight sm:text-[30px]
-          lg:text-[32px]">
+          lg:text-[32px] text-white">
 
             Join the{" "}
             <span className="text-[#FFD34D]">
