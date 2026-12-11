@@ -151,7 +151,7 @@ const ConferenceTracks = () => {
       {/* ================= HERO SECTION ================= */}
 
       <section
-        className="relative flex min-h-[240px] items-center bg-[#F5F9FA] bg-no-repeat sm:min-h-[270px] lg:min-h-[300px] xl:min-h-[330px]"
+        className="relative flex min-h-[240px] items-center bg-[#F5F9FA] bg-no-repeat sm:min-h-[260px] lg:min-h-[380px] xl:min-h-[380px]"
         style={{
           backgroundImage: `url(${confBg})`,
           backgroundSize: "100% 100%",

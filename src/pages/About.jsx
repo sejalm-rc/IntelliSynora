@@ -114,43 +114,65 @@ const About = () => {
 
   return (
     <main className="overflow-hidden bg-[#F8FAFB] text-[#08163D]">
-      {/* ================= HERO SECTION ================= */}
+      
+{/* ================= HERO SECTION ================= */}
 
-      <section
-        className="relative flex min-h-[240px] items-center bg-[#F5F9FA] bg-no-repeat sm:min-h-[270px] lg:min-h-[300px] xl:min-h-[380px]"
+<section
+  className="relative flex min-h-[240px] items-center overflow-hidden bg-[#F5F9FA] sm:min-h-[360px] lg:min-h-[380px]"
+>
+  {/* Background Image */}
+
+  <div
+    className="absolute inset-0 bg-[length:auto_100%] bg-right bg-no-repeat sm:bg-[length:100%_100%] sm:bg-center"
+    style={{
+      backgroundImage: `url(${aboutBg})`,
+    }}
+  />
+
+  {/* Mobile Background Overlay */}
+
+  <div className="absolute inset-0 bg-gradient-to-r from-[#F5F9FA] via-[#F5F9FA]/90 to-transparent sm:hidden" />
+
+  {/* Hero Content */}
+
+  <div className="relative z-10 mx-auto w-full max-w-[1440px] px-6 py-10 sm:px-10 lg:px-16">
+
+    <motion.div
+      initial={{ opacity: 0, x: -35 }}
+      animate={{ opacity: 1, x: 0 }}
+      transition={{ duration: 0.7 }}
+      className="w-full max-w-full sm:max-w-[60%] lg:max-w-[52%]"
+    >
+
+      <p className="mb-3 text-[10px] font-semibold uppercase tracking-[2px] sm:text-[12px] sm:tracking-[3px]">
+        About the Conference
+      </p>
+
+      <h1
+        className="text-[26px] font-semibold leading-[1.15] sm:text-[36px] lg:text-[38px] xl:text-[40px]"
         style={{
-          backgroundImage: `url(${aboutBg})`,
-          backgroundSize: "100% 100%",
-          backgroundPosition: "center",
+          fontFamily: "Georgia, serif",
         }}
       >
-        <div className="mx-auto w-full max-w-[1440px] px-6 py-10 sm:px-10 lg:px-16">
-          <motion.div
-            initial={{ opacity: 0, x: -35 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.7 }}
-            className="w-fit max-w-full rounded-xl bg-white/85 p-4 sm:max-w-[60%] lg:max-w-[52%] lg:bg-transparent lg:p-0"
-          >
-            <p className="mb-3 text-[11px] font-semibold uppercase tracking-[3px] sm:text-[12px]">
-              About the Conference
-            </p>
+        About
 
-            <h1
-              className="text-[30px] font-semibold leading-[1.15] sm:text-[36px] lg:text-[38px] xl:text-[40px]"
-              style={{
-                fontFamily: "Georgia, serif",
-              }}
-            >
-              About
-              <span className="mt-1 block">
-                IntelliSynora <span className="text-[#E5A000]">2027</span>
-              </span>
-            </h1>
+        <span className="mt-1 block">
+          IntelliSynora{" "}
+          <span className="text-[#E5A000]">
+            2027
+          </span>
+        </span>
 
-            <div className="mt-5 h-[3px] w-16 bg-gradient-to-r from-[#E5A000] to-[#F8D77D]" />
-          </motion.div>
-        </div>
-      </section>
+      </h1>
+
+      <div className="mt-5 h-[3px] w-16 bg-gradient-to-r from-[#E5A000] to-[#F8D77D]" />
+
+    </motion.div>
+
+  </div>
+
+</section>
+
 
       {/* ================= BREADCRUMB ================= */}
 

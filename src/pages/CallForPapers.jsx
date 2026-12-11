@@ -131,11 +131,17 @@ export default function CallForPapers() {
       {/* HERO SECTION */}
 
       <section
-        className="relative flex min-h-[220px] items-center bg-[#edf9fa] bg-cover bg-center bg-no-repeat sm:min-h-[260px] lg:min-h-[320px]"
-        style={{
-          backgroundImage: `url(${callForPaperBg})`,
-        }}
+        className="relative flex min-h-[240px] items-center overflow-hidden bg-[#F5F9FA] sm:min-h-[360px] lg:min-h-[380px]"
+
       >
+        {/* Background Image */}
+        
+          <div
+            className="absolute inset-0 bg-[length:auto_100%] bg-right bg-no-repeat sm:bg-[length:100%_100%] sm:bg-center"
+            style={{
+              backgroundImage: `url(${callForPaperBg})`,
+            }}
+          />
 
         {/* Mobile Overlay */}
 

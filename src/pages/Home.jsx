@@ -69,71 +69,97 @@ const Home = () => {
 
   return (
     <main className="overflow-hidden bg-[#F8FAFB] text-[#08163D]">
-      {/* ================= HERO SECTION ================= */}
+      
+{/* ================= HERO SECTION ================= */}
 
-      <section
-        className="relative flex min-h-[360px] items-center bg-[#F5F9FA] bg-no-repeat lg:min-h-[400px] xl:min-h-[470px]"
+<section
+  className="relative flex min-h-[360px] items-center overflow-hidden bg-[#F5F9FA] sm:min-h-[380px] lg:min-h-[400px] xl:min-h-[470px]"
+>
+  {/* Background Image */}
+
+  <div
+    className="absolute inset-0 bg-[length:auto_100%] bg-right bg-no-repeat sm:bg-[length:100%_100%] sm:bg-center"
+    style={{
+      backgroundImage: `url(${homeBg})`,
+    }}
+  />
+
+  {/* Mobile Background Overlay */}
+
+ <div className="absolute inset-0 bg-gradient-to-r from-[#F5F9FA] via-[#F5F9FA]/95 to-[#F5F9FA]/30 sm:hidden" />
+
+  {/* Hero Content */}
+
+  <div className="relative z-10 mx-auto w-full max-w-[1440px] px-6 py-10 sm:px-10 sm:py-12 lg:px-16">
+
+    <motion.div
+      initial={{ opacity: 0, x: -35 }}
+      animate={{ opacity: 1, x: 0 }}
+      transition={{ duration: 0.7 }}
+      className="w-full sm:w-[65%] md:w-[60%] lg:w-[52%]"
+    >
+
+      <p className="mb-3 text-[10px] font-semibold uppercase tracking-[2px] sm:text-[12px] sm:tracking-[3px]">
+        International Conference on
+      </p>
+
+      <h1
+        className="text-[27px] font-semibold leading-[1.15] sm:text-[30px] md:text-[34px] lg:text-[38px] xl:text-[40px]"
         style={{
-          backgroundImage: `url(${homeBg})`,
-          backgroundSize: "100% 100%",
-          backgroundPosition: "center",
+          fontFamily: "Georgia, serif",
         }}
       >
-        <div className="mx-auto w-full max-w-[1440px] px-6 py-12 sm:px-10 lg:px-16">
-          <motion.div
-            initial={{ opacity: 0, x: -35 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.7 }}
-            className="w-full rounded-xl bg-white/90 p-5 sm:w-[65%] md:w-[55%] lg:w-[52%] lg:bg-transparent lg:p-0"
-          >
-            <p className="mb-3 text-[11px] font-[600] uppercase tracking-[3px] sm:text-[12px]">
-              International Conference on
-            </p>
+        Artificial Intelligence and
+        <br className="hidden lg:block" /> Machine Learning
 
-            <h1
-              className="text-[30px] font-semibold leading-[1.12] sm:text-[36px] lg:text-[38px] xl:text-[40px]"
-              style={{
-                fontFamily: "Georgia, serif",
-              }}
-            >
-              Artificial Intelligence and
-              <br className="hidden lg:block" /> Machine Learning
-              <span className="mt-1 block text-[#00665F]">AIML Nexus 2027</span>
-            </h1>
+        <span className="mt-2 block text-[#00665F]">
+          AIML Nexus 2027
+        </span>
+      </h1>
 
-            <div className="my-5 h-[3px] w-16 bg-[#E5A000]" />
+      <div className="my-4 h-[3px] w-16 bg-[#E5A000] sm:my-5" />
 
-            <p className="max-w-[460px] text-[14px] font-medium italic leading-relaxed sm:text-[16px] lg:text-[18px]">
-              Advancing Intelligent Systems for a Smarter and Sustainable
-              Future.
-            </p>
+      <p className="max-w-[460px] text-[13px] font-medium italic leading-relaxed sm:text-[16px] lg:text-[18px]">
+        Advancing Intelligent Systems for a Smarter and Sustainable
+        Future.
+      </p>
 
-            <div className="mt-6 flex flex-wrap gap-4">
-              <Link
-                to="/paper-submission"
-                className="group inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-[#00786F] to-[#004D50] px-6 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
-              >
-                Submit Your Paper
-                <ArrowRight
-                  size={18}
-                  className="transition-transform group-hover:translate-x-1"
-                />
-              </Link>
+      {/* Hero Buttons */}
 
-              <Link
-                to="/registration"
-                className="group inline-flex items-center justify-center gap-2 rounded-lg border border-[#00665F] bg-white/80 px-6 py-3 text-sm font-semibold transition-all duration-300 hover:-translate-y-1 hover:bg-[#00665F] hover:text-white"
-              >
-                Register Now
-                <ArrowRight
-                  size={18}
-                  className="transition-transform group-hover:translate-x-1"
-                />
-              </Link>
-            </div>
-          </motion.div>
-        </div>
-      </section>
+      {/* ================= HERO BUTTONS ================= */}
+
+<div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-nowrap lg:gap-4">
+
+  <Link
+    to="/paper-submission"
+    className="group inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-gradient-to-r from-[#00786F] to-[#004D50] px-5 py-3 text-[13px] font-semibold text-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg sm:w-auto sm:px-3 md:px-4 lg:px-6 lg:text-sm"
+  >
+    Submit Your Paper
+    <ArrowRight
+      size={18}
+      className="shrink-0 transition-transform group-hover:translate-x-1"
+    />
+  </Link>
+
+  <Link
+    to="/registration"
+    className="group inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-[#00665F] bg-white/80 px-5 py-3 text-[13px] font-semibold transition-all duration-300 hover:-translate-y-1 hover:bg-[#00665F] hover:text-white sm:w-auto sm:px-3 md:px-4 lg:px-6 lg:text-sm"
+  >
+    Register Now
+    <ArrowRight
+      size={18}
+      className="shrink-0 transition-transform group-hover:translate-x-1"
+    />
+  </Link>
+
+</div>
+
+    </motion.div>
+
+  </div>
+
+</section>
+
 
       {/* ================= CONFERENCE INFORMATION ================= */}
 
