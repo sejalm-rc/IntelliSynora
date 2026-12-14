@@ -128,32 +128,48 @@ const Home = () => {
 
       {/* ================= HERO BUTTONS ================= */}
 
-<div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-nowrap lg:gap-4">
+<div className="mt-6 flex flex-col items-start gap-3
+  sm:flex-row sm:flex-nowrap sm:items-center lg:gap-4">
 
   <Link
     to="/paper-submission"
-    className="group inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-gradient-to-r from-[#00786F] to-[#004D50] px-5 py-3 text-[13px] font-semibold text-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg sm:w-auto sm:px-3 md:px-4 lg:px-6 lg:text-sm"
+    className="group inline-flex w-fit items-center justify-center
+    gap-2 whitespace-nowrap rounded-lg
+    bg-gradient-to-r from-[#00786F] to-[#004D50]
+    px-5 py-3 text-[13px] font-semibold text-white
+    shadow-sm transition-all duration-300
+    hover:-translate-y-1 hover:shadow-lg
+    sm:px-3 md:px-4 lg:px-6 lg:text-sm"
   >
     Submit Your Paper
+
     <ArrowRight
       size={18}
-      className="shrink-0 transition-transform group-hover:translate-x-1"
+      className="shrink-0 transition-transform
+      group-hover:translate-x-1"
     />
   </Link>
 
   <Link
     to="/registration"
-    className="group inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-[#00665F] bg-white/80 px-5 py-3 text-[13px] font-semibold transition-all duration-300 hover:-translate-y-1 hover:bg-[#00665F] hover:text-white sm:w-auto sm:px-3 md:px-4 lg:px-6 lg:text-sm"
+    className="group inline-flex w-fit items-center justify-center
+    gap-2 whitespace-nowrap rounded-lg
+    border border-[#00665F] bg-white/80
+    px-5 py-3 text-[13px] font-semibold
+    transition-all duration-300
+    hover:-translate-y-1 hover:bg-[#00665F] hover:text-white
+    sm:px-3 md:px-4 lg:px-6 lg:text-sm"
   >
     Register Now
+
     <ArrowRight
       size={18}
-      className="shrink-0 transition-transform group-hover:translate-x-1"
+      className="shrink-0 transition-transform
+      group-hover:translate-x-1"
     />
   </Link>
 
 </div>
-
     </motion.div>
 
   </div>
