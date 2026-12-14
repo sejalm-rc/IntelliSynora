@@ -221,7 +221,7 @@ export default function Committee() {
 
             <h2
               className="text-center font-serif
-            text-[20px] font-bold sm:text-[22px]
+            text-[20px] font-semibold sm:text-[22px]
             lg:text-[26px]"
             >
               Organizing Committee
