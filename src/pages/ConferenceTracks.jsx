@@ -150,47 +150,67 @@ const ConferenceTracks = () => {
 
       {/* ================= HERO SECTION ================= */}
 
-      <section
-        className="relative flex min-h-[240px] items-center bg-[#F5F9FA] bg-no-repeat sm:min-h-[260px] lg:min-h-[380px] xl:min-h-[380px]"
-        style={{
-          backgroundImage: `url(${confBg})`,
-          backgroundSize: "100% 100%",
-          backgroundPosition: "center",
-        }}
+<section
+  className="relative flex min-h-[210px] items-center overflow-hidden
+  bg-[#F5F9FA] sm:min-h-[250px] lg:min-h-[300px]"
+>
+  {/* Background Image */}
+
+  <div
+    className="absolute inset-0 bg-no-repeat"
+    style={{
+      backgroundImage: `url(${confBg})`,
+      backgroundSize: "100% 100%",
+      backgroundPosition: "center top",
+    }}
+  />
+
+  {/* Mobile Overlay */}
+
+  <div
+    className="absolute inset-0 bg-gradient-to-r
+    from-white/95 via-white/70 to-transparent sm:hidden"
+  />
+
+  {/* Hero Content */}
+
+  <div
+    className="relative z-10 mx-auto w-full
+    max-w-[1280px] px-5 sm:px-8 lg:px-12"
+  >
+    <motion.div
+      initial={{ opacity: 0, x: -35 }}
+      animate={{ opacity: 1, x: 0 }}
+      transition={{ duration: 0.7 }}
+    >
+      <p
+        className="mb-2 text-[13px] font-bold
+        uppercase tracking-[4px] sm:text-[15px]"
       >
+        Conference
+      </p>
 
-        <div className="mx-auto w-full max-w-[1440px] px-6 py-10 sm:px-10 lg:px-16">
+      <h1
+        className="font-serif text-[32px] font-bold
+        leading-tight text-[#080D35]
+        sm:text-[36px] lg:text-[40px]"
+      >
+        Conference
+        <span className="block">
+          Tracks
+        </span>
+      </h1>
 
-          <motion.div
-            initial={{ opacity: 0, x: -35 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.7 }}
-            className="w-fit max-w-full rounded-xl bg-white/85 p-4 sm:max-w-[60%] lg:max-w-[52%] lg:bg-transparent lg:p-0"
-          >
+      <div
+        className="mt-4 h-[4px] w-[70px]
+        bg-gradient-to-r from-[#FFB800]
+        to-transparent"
+      />
 
-            <p className="mb-3 text-[11px] font-semibold uppercase tracking-[3px] sm:text-[12px]">
-              Conference
-            </p>
+    </motion.div>
+  </div>
 
-            <h1
-              className="text-[30px] font-semibold leading-[1.15] sm:text-[36px] lg:text-[38px] xl:text-[40px]"
-              style={{
-                fontFamily: "Georgia, serif",
-              }}
-            >
-              Conference
-              <span className="block">
-                Tracks
-              </span>
-            </h1>
-
-            <div className="mt-5 h-[3px] w-16 bg-gradient-to-r from-[#E5A000] to-transparent" />
-
-          </motion.div>
-
-        </div>
-
-      </section>
+</section>
 
 
       {/* ================= BREADCRUMB ================= */}
@@ -447,7 +467,7 @@ const ConferenceTracks = () => {
               />
 
               <h2
-                className="text-[23px] font-semibold leading-tight sm:text-[26px]"
+                className="text-[23px] font-semibold leading-tight text-white sm:text-[26px]"
                 style={{
                   fontFamily: "Georgia, serif",
                 }}
